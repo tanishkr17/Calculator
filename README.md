@@ -1,0 +1,1 @@
+A premium futuristic calculator built with HTML, CSS, and JavaScript, featuring a modern glassmorphism interface, responsive design, standard and scientific calculations, keyboard support, calculation history, dark/light mode, and smooth animations to deliver an intuitive and engaging user experience.
